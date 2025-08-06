@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>User Registration</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <form class="login-card" autocomplete="off" id="registerForm">
+    <div class="login-title">Register</div>
+    <div class="message" id="messageBox"></div>
+
+    <div class="form-group">
+      <input type="text" class="form-input" id="username" required placeholder=" " autocomplete="username" />
+      <label class="form-label" for="username">Username</label>
+    </div>
+
+    <div class="form-group" style="position:relative;">
+      <input type="password" class="form-input" id="password" required placeholder=" " autocomplete="new-password" />
+      <label class="form-label" for="password">Password</label>
+      <span class="password-toggle" id="togglePwd" tabindex="0" aria-label="Show/Hide password">&#128065;</span>
+    </div>
+
+    <div class="form-group" style="position:relative;">
+      <input type="password" class="form-input" id="confirmPassword" required placeholder=" " autocomplete="new-password" />
+      <label class="form-label" for="confirmPassword">Confirm Password</label>
+      <span class="password-toggle" id="toggleConfirmPwd" tabindex="0" aria-label="Show/Hide password">&#128065;</span>
+    </div>
+
+    <button type="submit" class="login-btn">Register</button>
+  </form>
+  <script src="register.js"></script>
+</body>
+</html>
